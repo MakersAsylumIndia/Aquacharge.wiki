@@ -1,4 +1,4 @@
-**Day 1-** 
+## **Starting off-** 
 
 Today- our first hands-on session time with the project- was exciting yet challenging.
 
