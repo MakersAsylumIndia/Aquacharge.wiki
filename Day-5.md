@@ -1,0 +1,3 @@
+## Day 5
+
+After a tiring day 4, we started off well with finalising our codes and hardware for the prototype. We got an early win with our TDS sensor giving correct readings on the display, and our LED changing colours accordingly. Since we still had two whole days, we decided to continue working on the pH sensor and also try adding the IoT feature. However, the later idea was shot down by our mentors. We therefore spent the day drawing extremely rough and shabby sketches of our model, finishing multiple iterations of our 3D design, planning how to solder the components together and calibrating the pH sensor. By the end of the day, the pH sensor was working and giving values- hoping we can continue the same tomorrow and have a working prototype by the end. 
